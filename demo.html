@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Safety System - Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-shield-alt text-blue-600 text-2xl mr-2"></i>
+                    <span class="text-xl font-bold text-gray-900">TouristGuard</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        <i class="fas fa-sign-in-alt mr-2"></i>Login
+                    </button>
+                    <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                        <i class="fas fa-user-plus mr-2"></i>Register
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                Smart Tourist Safety Monitoring
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                AI-powered platform using geo-fencing and real-time monitoring to ensure tourist safety worldwide
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                    <i class="fas fa-eye mr-2"></i>View Live Monitoring
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                    <i class="fas fa-info-circle mr-2"></i>Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">
+                Advanced Safety Features
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">AI-Powered Monitoring</h3>
+                    <p class="text-gray-600">
+                        Advanced artificial intelligence continuously analyzes tourist behavior and environmental factors to predict and prevent potential safety incidents.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="text-green-600 text-4xl mb-4">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Geo-fencing Technology</h3>
+                    <p class="text-gray-600">
+                        Smart virtual boundaries that automatically alert authorities and tourists when entering or exiting designated safe zones.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="text-purple-600 text-4xl mb-4">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Digital ID Management</h3>
+                    <p class="text-gray-600">
+                        Secure, tamper-proof digital identity management with QR code verification for instant identity verification.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="text-red-600 text-4xl mb-4">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Real-time Response</h3>
+                    <p class="text-gray-600">
+                        Instant incident detection and automated emergency response system connecting tourists with local authorities within seconds.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="text-orange-600 text-4xl mb-4">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Mobile Integration</h3>
+                    <p class="text-gray-600">
+                        Seamless mobile app integration with GPS tracking, emergency buttons, and real-time safety alerts.
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="text-indigo-600 text-4xl mb-4">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Global Coverage</h3>
+                    <p class="text-gray-600">
+                        Worldwide monitoring network with local partnerships ensuring consistent safety standards across all tourist destinations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">
+                Live Safety Dashboard
+            </h2>
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+                    <div class="bg-blue-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-users text-blue-600 text-3xl mb-2"></i>
+                        <h3 class="text-2xl font-bold text-blue-900">2,847</h3>
+                        <p class="text-blue-700">Active Tourists</p>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-map-marker-alt text-green-600 text-3xl mb-2"></i>
+                        <h3 class="text-2xl font-bold text-green-900">156</h3>
+                        <p class="text-green-700">Monitored Zones</p>
+                    </div>
+                    <div class="bg-purple-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-shield-alt text-purple-600 text-3xl mb-2"></i>
+                        <h3 class="text-2xl font-bold text-purple-900">98.7%</h3>
+                        <p class="text-purple-700">Safety Score</p>
+                    </div>
+                    <div class="bg-orange-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-clock text-orange-600 text-3xl mb-2"></i>
+                        <h3 class="text-2xl font-bold text-orange-900">1.2s</h3>
+                        <p class="text-orange-700">Avg Response Time</p>
+                    </div>
+                </div>
+
+                <!-- Map Simulation -->
+                <div class="bg-gray-200 rounded-lg h-64 flex items-center justify-center">
+                    <div class="text-center text-gray-600">
+                        <i class="fas fa-map text-4xl mb-4"></i>
+                        <p class="text-lg font-semibold">Interactive Safety Map</p>
+                        <p class="text-sm">Real-time zone monitoring and incident tracking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Incident Reporting Demo -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">
+                Incident Reporting System
+            </h2>
+            <div class="bg-white border-2 border-gray-200 rounded-xl shadow-lg p-8">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Incident Type</label>
+                            <select class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option>Select incident type</option>
+                                <option>Theft</option>
+                                <option>Assault</option>
+                                <option>Medical Emergency</option>
+                                <option>Lost Items</option>
+                                <option>Harassment</option>
+                                <option>Accident</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Severity</label>
+                            <select class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option>Low</option>
+                                <option>Medium</option>
+                                <option>High</option>
+                                <option>Critical</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Description</label>
+                        <textarea rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Describe the incident in detail..."></textarea>
+                    </div>
+                    <div class="flex items-center">
+                        <input type="checkbox" class="h-4 w-4 text-red-600 focus:ring-red-500 border-gray-300 rounded">
+                        <label class="ml-2 text-sm text-gray-900">This is an emergency requiring immediate response</label>
+                    </div>
+                    <button class="w-full bg-red-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                        <i class="fas fa-exclamation-triangle mr-2"></i>Report Incident
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital ID Demo -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16">
+                Digital Identity Management
+            </h2>
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-100 rounded-lg p-6 border-2 border-blue-200">
+                        <div class="text-center mb-6">
+                            <div class="inline-flex items-center justify-center w-16 h-16 bg-blue-600 rounded-full mb-4">
+                                <i class="fas fa-shield-alt text-white text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900">TouristGuard Digital ID</h3>
+                            <p class="text-blue-600 font-medium">Verified Identity</p>
+                        </div>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Name:</span>
+                                <span class="font-semibold">John Doe</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Nationality:</span>
+                                <span class="font-semibold">United States</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">ID Number:</span>
+                                <span class="font-semibold">TG-2024-****-****</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Valid Until:</span>
+                                <span class="font-semibold">Dec 31, 2024</span>
+                            </div>
+                        </div>
+                        <div class="mt-6 text-center">
+                            <div class="inline-block bg-white p-4 rounded-lg border-2 border-gray-200">
+                                <i class="fas fa-qrcode text-4xl text-gray-400"></i>
+                                <p class="text-xs text-gray-500 mt-2">QR Code</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-4">Profile Information</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                                <input type="text" value="John Doe" class="w-full p-3 border border-gray-300 rounded-lg" readonly>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                                <input type="email" value="john@example.com" class="w-full p-3 border border-gray-300 rounded-lg bg-gray-100" readonly>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                                <input type="tel" value="+1-555-0123" class="w-full p-3 border border-gray-300 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Emergency Contact</label>
+                                <input type="text" value="Jane Doe (+1-555-0124)" class="w-full p-3 border border-gray-300 rounded-lg">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="flex items-center justify-center mb-4">
+                    <i class="fas fa-shield-alt text-blue-400 text-2xl mr-2"></i>
+                    <span class="text-xl font-semibold">TouristGuard</span>
+                </div>
+                <p class="text-gray-400 mb-4">
+                    Powered by AI, Geo-fencing & Blockchain Technology
+                </p>
+                <p class="text-sm text-gray-500">
+                    © 2024 TouristGuard. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple demo functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add some interactive elements
+            const buttons = document.querySelectorAll('button');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    alert('This is a demo! In the full application, this would perform the actual function.');
+                });
+            });
+
+            // Simulate real-time updates
+            setInterval(() => {
+                const activeTourists = document.querySelector('.text-blue-900');
+                if (activeTourists) {
+                    const current = parseInt(activeTourists.textContent.replace(',', ''));
+                    const newValue = current + Math.floor(Math.random() * 3) - 1;
+                    activeTourists.textContent = newValue.toLocaleString();
+                }
+            }, 5000);
+        });
+    </script>
+</body>
+</html>

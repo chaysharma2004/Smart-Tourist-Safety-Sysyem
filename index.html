@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Tourist Safety Monitoring & Incident Response System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>TouristGuard</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#monitoring">Monitoring</a></li>
+                <li><a href="#incident">Incident Response</a></li>
+                <li><a href="#digital-id">Digital ID</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Smart Tourist Safety Monitoring & Incident Response System</h1>
+                <p>Advanced AI-powered platform using geo-fencing and blockchain technology to ensure tourist safety worldwide. Real-time monitoring, quick incident response, and secure digital identity management.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('monitoring')">
+                        <i class="fas fa-eye"></i> View Live Monitoring
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('features')">
+                        <i class="fas fa-info-circle"></i> Learn More
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="safety-indicators">
+                    <div class="indicator active">
+                        <i class="fas fa-check-circle"></i>
+                        <span>AI Monitoring Active</span>
+                    </div>
+                    <div class="indicator active">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Geo-fencing Enabled</span>
+                    </div>
+                    <div class="indicator active">
+                        <i class="fas fa-link"></i>
+                        <span>Blockchain Secured</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Advanced Safety Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered Monitoring</h3>
+                    <p>Advanced artificial intelligence continuously analyzes tourist behavior, location data, and environmental factors to predict and prevent potential safety incidents.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Geo-fencing Technology</h3>
+                    <p>Smart virtual boundaries that automatically alert authorities and tourists when entering or exiting designated safe zones, ensuring constant location awareness.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Blockchain Digital IDs</h3>
+                    <p>Secure, tamper-proof digital identity management using blockchain technology, ensuring instant verification and reducing identity fraud risks.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Real-time Response</h3>
+                    <p>Instant incident detection and automated emergency response system that connects tourists with local authorities and emergency services within seconds.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Integration</h3>
+                    <p>Seamless mobile app integration with GPS tracking, emergency buttons, and real-time safety alerts for tourists on the go.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Coverage</h3>
+                    <p>Worldwide monitoring network with local partnerships, ensuring consistent safety standards and rapid response across all tourist destinations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Monitoring Dashboard -->
+    <section id="monitoring" class="monitoring">
+        <div class="container">
+            <h2>Live Safety Monitoring Dashboard</h2>
+            <div class="dashboard">
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 id="active-tourists">2,847</h3>
+                            <p>Active Tourists</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 id="monitored-zones">156</h3>
+                            <p>Monitored Zones</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    <div class="stat-content">
+                            <h3 id="safety-score">98.7%</h3>
+                            <p>Safety Score</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 id="response-time">1.2s</h3>
+                            <p>Avg Response Time</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="monitoring-map">
+                    <div class="map-container">
+                        <div class="map-header">
+                            <h3>Global Tourist Safety Map</h3>
+                            <div class="map-controls">
+                                <button class="map-btn active" data-zone="all">All Zones</button>
+                                <button class="map-btn" data-zone="high-risk">High Risk</button>
+                                <button class="map-btn" data-zone="safe">Safe Zones</button>
+                            </div>
+                        </div>
+                        <div class="map-visualization">
+                            <div class="map-points">
+                                <div class="map-point safe" style="top: 20%; left: 30%;" data-info="Tokyo, Japan - 1,234 tourists"></div>
+                                <div class="map-point safe" style="top: 35%; left: 45%;" data-info="Paris, France - 987 tourists"></div>
+                                <div class="map-point safe" style="top: 40%; left: 60%;" data-info="New York, USA - 1,456 tourists"></div>
+                                <div class="map-point warning" style="top: 25%; left: 70%;" data-info="Dubai, UAE - 543 tourists"></div>
+                                <div class="map-point safe" style="top: 50%; left: 25%;" data-info="London, UK - 1,123 tourists"></div>
+                                <div class="map-point safe" style="top: 60%; left: 80%;" data-info="Sydney, Australia - 789 tourists"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-activity">
+                    <h3>Recent Safety Activities</h3>
+                    <div class="activity-feed">
+                        <div class="activity-item">
+                            <div class="activity-icon safe">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>Tourist Check-in:</strong> Sarah M. safely arrived in Tokyo, Japan</p>
+                                <span class="activity-time">2 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon warning">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>Geo-fence Alert:</strong> Tourist John D. approaching restricted area in Dubai</p>
+                                <span class="activity-time">5 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon safe">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>Safety Verification:</strong> Digital ID verified for 1,234 tourists in Paris</p>
+                                <span class="activity-time">8 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon info">
+                                <i class="fas fa-info-circle"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>System Update:</strong> AI monitoring algorithms updated successfully</p>
+                                <span class="activity-time">15 minutes ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Incident Response Section -->
+    <section id="incident" class="incident-response">
+        <div class="container">
+            <h2>Rapid Incident Response System</h2>
+            <div class="incident-grid">
+                <div class="incident-card">
+                    <div class="incident-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Emergency Response</h3>
+                    </div>
+                    <p>Instant connection to local emergency services with GPS coordinates and tourist information automatically transmitted.</p>
+                    <div class="response-stats">
+                        <div class="response-stat">
+                            <span class="stat-number">1.2s</span>
+                            <span class="stat-label">Response Time</span>
+                        </div>
+                        <div class="response-stat">
+                            <span class="stat-number">99.8%</span>
+                            <span class="stat-label">Success Rate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="incident-card">
+                    <div class="incident-header">
+                        <i class="fas fa-phone"></i>
+                        <h3>24/7 Support</h3>
+                    </div>
+                    <p>Round-the-clock multilingual support team ready to assist tourists in any emergency situation or safety concern.</p>
+                    <div class="response-stats">
+                        <div class="response-stat">
+                            <span class="stat-number">15</span>
+                            <span class="stat-label">Languages</span>
+                        </div>
+                        <div class="response-stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Availability</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="incident-card">
+                    <div class="incident-header">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>Location Tracking</h3>
+                    </div>
+                    <p>Real-time GPS tracking with privacy protection, allowing authorities to locate tourists in emergency situations.</p>
+                    <div class="response-stats">
+                        <div class="response-stat">
+                            <span class="stat-number">3m</span>
+                            <span class="stat-label">Accuracy</span>
+                        </div>
+                        <div class="response-stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Coverage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="emergency-button-container">
+                <button class="emergency-button" onclick="triggerEmergency()">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>Emergency Alert</span>
+                </button>
+                <p class="emergency-note">Press in case of emergency - immediate response guaranteed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital ID Management -->
+    <section id="digital-id" class="digital-id">
+        <div class="container">
+            <h2>Blockchain Digital Identity Management</h2>
+            <div class="id-container">
+                <div class="id-features">
+                    <div class="id-feature">
+                        <div class="id-icon">
+                            <i class="fas fa-fingerprint"></i>
+                        </div>
+                        <h3>Biometric Verification</h3>
+                        <p>Advanced biometric authentication using facial recognition and fingerprint scanning for secure identity verification.</p>
+                    </div>
+                    <div class="id-feature">
+                        <div class="id-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>Blockchain Security</h3>
+                        <p>Tamper-proof digital identity stored on blockchain with end-to-end encryption ensuring maximum security.</p>
+                    </div>
+                    <div class="id-feature">
+                        <div class="id-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Instant Verification</h3>
+                        <p>Real-time identity verification across all partner locations and services with sub-second response times.</p>
+                    </div>
+                </div>
+                
+                <div class="id-demo">
+                    <div class="id-card">
+                        <div class="id-header">
+                            <h3>Digital Tourist ID</h3>
+                            <div class="id-status verified">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Verified</span>
+                            </div>
+                        </div>
+                        <div class="id-content">
+                            <div class="id-photo">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="id-details">
+                                <div class="id-field">
+                                    <label>Name:</label>
+                                    <span>John Doe</span>
+                                </div>
+                                <div class="id-field">
+                                    <label>Nationality:</label>
+                                    <span>United States</span>
+                                </div>
+                                <div class="id-field">
+                                    <label>ID Number:</label>
+                                    <span>TG-2024-****-****</span>
+                                </div>
+                                <div class="id-field">
+                                    <label>Valid Until:</label>
+                                    <span>Dec 31, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="id-qr">
+                            <div class="qr-code">
+                                <i class="fas fa-qrcode"></i>
+                            </div>
+                            <p>Scan for verification</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Emergency Hotline</h3>
+                            <p>+1 (555) 123-4567</p>
+                            <span>Available 24/7</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Support Email</h3>
+                            <p>support@touristguard.com</p>
+                            <span>Response within 1 hour</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Global Headquarters</h3>
+                            <p>123 Safety Plaza, Tech City</p>
+                            <span>Available worldwide</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" name="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="emergency">Emergency Support</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="partnership">Partnership</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>TouristGuard</span>
+                    </div>
+                    <p>Advanced AI-powered tourist safety monitoring and incident response system ensuring secure travel experiences worldwide.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#monitoring">Monitoring</a></li>
+                        <li><a href="#incident">Incident Response</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Emergency</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TouristGuard. All rights reserved. | Powered by AI, Geo-fencing & Blockchain Technology</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
